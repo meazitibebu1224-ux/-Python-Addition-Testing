@@ -1,4 +1,5 @@
 def subtract(a, b):
+    print("Version from conflict one")
     return a - b
 
 
